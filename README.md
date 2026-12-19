@@ -81,17 +81,16 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
 - Engineered leak-free imbalanced classification pipelines (`imblearn` + `SMOTE` + `GridSearchCV`) and unsupervised order segmentation (`PCA` + `K-Means`).
 - Conducted exploratory data analysis and translated model trade-offs (Precision, Recall, ROC-AUC) into actionable reporting.
 
-### AI & Machine Learning Engineer · Pytensa
+### Applied Machine Intelligence Engineer · Pytensa
 - Building practical AI and Machine Learning solutions across Computer Vision, Deep Learning and NLP.
 - Developing and evaluating machine learning models for real-world applications, from data preparation to deployment.
 - Turning trained models into tested, usable applications with clean interfaces, REST APIs and exportable reports.
 
 ### BS in Artificial Intelligence · The Islamia University of Bahawalpur
 - Core focus across Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Data Science.
+## Featured Portfolio Projects
 
 ---
-
-## Featured Portfolio Projects
 
 <table>
   <tr>
