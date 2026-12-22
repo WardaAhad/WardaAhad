@@ -96,77 +96,73 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/RomanUrduLens-NLP">
-        <img src="https://raw.githubusercontent.com/WardaAhad/RomanUrduLens-NLP/main/screenshots/01_home.png" alt="RomanUrduLens NLP" />
+        <img src="assets/cards/romanurdulens.png" alt="RomanUrduLens NLP" width="100%" />
       </a>
       <br/><br/>
-      <strong><a href="https://github.com/WardaAhad/RomanUrduLens-NLP">RomanUrduLens — Context-Aware Roman Urdu NLP</a></strong>
+      <strong><a href="https://github.com/WardaAhad/RomanUrduLens-NLP">RomanUrduLens — Roman Urdu NLP</a></strong>
       <br/>
-      100% local Flask platform for sentiment (Macro F1 <code>0.7040</code>) &amp; emotion (Macro F1 <code>0.9278</code>) analysis across a 5-model benchmark (<code>Soft-Vote Ensemble</code>, <code>LinearSVC</code>, <code>LogReg</code>, <code>NB</code>, <code>BiLSTM</code>), live Arena, explainability, calibration audit, Dark Mode, bulk CSV &amp; 22 <code>pytest</code> tests.
+      Local Flask app for sentiment (F1 <code>0.704</code>) &amp; emotion (F1 <code>0.928</code>) analysis across 5 benchmarked models, live Arena, explainability, Dark Mode, bulk CSV &amp; 22 <code>pytest</code> tests.
       <br/><br/>
-      <code>Flask</code> <code>scikit-learn</code> <code>Keras BiLSTM</code> <code>NLP</code> <code>Explainable AI</code>
+      <code>Flask</code> <code>scikit-learn</code> <code>BiLSTM</code> <code>NLP</code> <code>XAI</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://pawcare-topaz.vercel.app/">
-        <img src="assets/pawcare/01_home.png" alt="PawCare Veterinary Clinic & Home Care" />
+        <img src="assets/cards/pawcare.png" alt="PawCare Veterinary Clinic & Home Care" width="100%" />
       </a>
       <br/><br/>
-      <a href="https://pawcare-topaz.vercel.app/">
-        <img src="assets/pawcare/02_triage.png" alt="PawCare Interactive Pet Care Guidance" />
-      </a>
-      <br/><br/>
-      <strong><a href="https://pawcare-topaz.vercel.app/">PawCare — Veterinary Clinic &amp; Home Care</a></strong> <em>(Private Repo)</em>
+      <strong><a href="https://pawcare-topaz.vercel.app/">PawCare — Veterinary &amp; Home Care</a></strong> <em>(Private)</em>
       <br/>
-      Live bilingual (<code>EN</code> / <code>اردو RTL</code>) veterinary care platform deployed on Vercel (<a href="https://pawcare-topaz.vercel.app/">Live Demo</a>). Features an interactive pet-care triage guide, doctor profiles, emergency contact line, service listings &amp; pre-filled WhatsApp appointment booking.
+      Live bilingual (<code>EN</code> / <code>اردو RTL</code>) vet clinic platform on Vercel (<a href="https://pawcare-topaz.vercel.app/">Live Demo</a>) with interactive pet triage guide, doctor profiles, emergency line &amp; WhatsApp booking.
       <br/><br/>
-      <code>Vercel</code> <code>Bilingual RTL</code> <code>WhatsApp Booking</code> <code>Private Source</code>
+      <code>Vercel</code> <code>Bilingual RTL</code> <code>WhatsApp</code> <code>Private</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/pulmoscan-ai">
-        <img src="https://raw.githubusercontent.com/WardaAhad/pulmoscan-ai/main/screenshots/analysis_result.png" alt="PulmoScan AI" />
+        <img src="assets/cards/pulmoscan.png" alt="PulmoScan AI" width="100%" />
       </a>
       <br/><br/>
-      <strong><a href="https://github.com/WardaAhad/pulmoscan-ai">PulmoScan AI — Chest X-Ray Screening &amp; Grad-CAM</a></strong>
+      <strong><a href="https://github.com/WardaAhad/pulmoscan-ai">PulmoScan AI — Chest X-Ray &amp; Grad-CAM</a></strong>
       <br/>
-      Local Flask screening application built with PyTorch <code>DenseNet-121</code>, <code>Grad-CAM</code> activation overlays, structured preliminary reports, and <code>ReportLab</code> PDF export. Includes a 1-click sample demo and <code>unittest</code> suite.
+      Local Flask screening app using PyTorch <code>DenseNet-121</code>, <code>Grad-CAM</code> heatmaps, structured reports, <code>ReportLab</code> PDF export, 1-click sample demo &amp; <code>unittest</code> suite.
       <br/><br/>
-      <code>PyTorch</code> <code>DenseNet-121</code> <code>Grad-CAM</code> <code>OpenCV</code> <code>Flask</code>
+      <code>PyTorch</code> <code>DenseNet-121</code> <code>Grad-CAM</code> <code>Flask</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/clinicplanpak">
-        <img src="https://raw.githubusercontent.com/WardaAhad/clinicplanpak/main/docs/screenshots/dashboard.png" alt="ClinicPlan PK" />
+        <img src="assets/cards/clinicplan.png" alt="ClinicPlan PK" width="100%" />
       </a>
       <br/><br/>
       <strong><a href="https://github.com/WardaAhad/clinicplanpak">ClinicPlan PK — Clinic Financial &amp; ML Planner</a></strong>
       <br/>
-      Local-first Flask platform spanning 153 Pakistani cities with cash-flow modeling, quantile profitability prediction, 10,000-iteration Monte Carlo simulation, <code>SHAP</code> explanations, and 77 <code>pytest</code> tests.
+      Local Flask platform covering 153 Pakistani cities with cash-flow modeling, Monte Carlo simulation, <code>SHAP</code> explanations, quantile profit prediction &amp; 77 <code>pytest</code> tests.
       <br/><br/>
-      <code>Flask</code> <code>scikit-learn</code> <code>SHAP</code> <code>SQLAlchemy</code> <code>pytest</code>
+      <code>Flask</code> <code>scikit-learn</code> <code>SHAP</code> <code>pytest</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/road-damage-ai-detection">
-        <img src="https://raw.githubusercontent.com/WardaAhad/road-damage-ai-detection/main/reports/road_damage_detection/val_batch0_pred.jpg" alt="Road Damage Detection" />
+        <img src="assets/cards/roaddamage.png" alt="Road Damage Detection" width="100%" />
       </a>
       <br/><br/>
       <strong><a href="https://github.com/WardaAhad/road-damage-ai-detection">Road Damage Detection (YOLOv11)</a></strong>
       <br/>
-      Object detection model trained on RDD2022 across 4 road damage classes (<code>D00</code>, <code>D10</code>, <code>D20</code>, <code>D40</code>; mAP@0.50: <code>0.4554</code>), deployed as a standalone Streamlit interface (<a href="https://road-damage-ai-detection-zlum5wd8ojrh6toetrnlqb.streamlit.app/">Live Demo</a>).
+      Object detection on RDD2022 across 4 damage classes (<code>D00</code>–<code>D40</code>; mAP@0.50: <code>0.4554</code>), deployed as a Streamlit web app (<a href="https://road-damage-ai-detection-zlum5wd8ojrh6toetrnlqb.streamlit.app/">Live Demo</a>).
       <br/><br/>
       <code>YOLOv11</code> <code>PyTorch</code> <code>OpenCV</code> <code>Streamlit</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/imdb_rnn_web_app">
-        <img src="https://raw.githubusercontent.com/WardaAhad/imdb_rnn_web_app/main/screenshots/app_prediction.png" alt="IMDb Genre Classifier" />
+        <img src="assets/cards/imdb.png" alt="IMDb Genre Classifier" width="100%" />
       </a>
       <br/><br/>
       <strong><a href="https://github.com/WardaAhad/imdb_rnn_web_app">IMDb Movie Genre Classifier (RNN)</a></strong>
       <br/>
-      Multi-class NLP sequence classifier built with TensorFlow/Keras (<code>Embedding</code> + <code>SimpleRNN</code>) predicting movie genres and top-5 probabilities from plot summaries in Streamlit.
+      Multi-class NLP sequence classifier with TensorFlow/Keras (<code>Embedding</code> + <code>SimpleRNN</code>) predicting movie genres &amp; top-5 probabilities from plots in Streamlit.
       <br/><br/>
-      <code>TensorFlow</code> <code>Keras</code> <code>NLP</code> <code>SimpleRNN</code> <code>Streamlit</code>
+      <code>TensorFlow</code> <code>Keras</code> <code>SimpleRNN</code> <code>Streamlit</code>
     </td>
   </tr>
 </table>
