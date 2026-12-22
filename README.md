@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Warda_Ahad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/warda-ahad-ai)
 [![Kaggle](https://img.shields.io/badge/Kaggle-wardaahad-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/wardaahad)
-[![Repositories](https://img.shields.io/badge/GitHub-17_Repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WardaAhad?tab=repositories)
+[![Repositories](https://img.shields.io/badge/GitHub-18_Repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WardaAhad?tab=repositories)
 
 <br/>
 
@@ -53,7 +53,7 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
     <td width="50%" valign="top">
       <h3>Deep Learning &amp; NLP</h3>
       <ul>
-        <li>Sequence &amp; text classification models with TensorFlow/Keras (<code>SimpleRNN</code>, <code>ANN</code>)</li>
+        <li>Sequence &amp; text classification models with TensorFlow/Keras (<code>BiLSTM</code>, <code>SimpleRNN</code>, <code>ANN</code>)</li>
         <li>Tokenization, padding, label encoding, and artifact serialization</li>
         <li>Class-imbalance evaluation prioritizing Precision, Recall, F1, and ROC-AUC</li>
       </ul>
@@ -88,11 +88,35 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
 
 ### BS in Artificial Intelligence · The Islamia University of Bahawalpur
 - Core focus across Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Data Science.
-## Featured Portfolio Projects
-
 ---
 
+## Featured Portfolio Projects
+
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/WardaAhad/RomanUrduLens-NLP">
+        <img src="https://raw.githubusercontent.com/WardaAhad/RomanUrduLens-NLP/main/screenshots/01_home.png" alt="RomanUrduLens NLP" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/WardaAhad/RomanUrduLens-NLP">RomanUrduLens — Context-Aware Roman Urdu NLP</a></strong>
+      <br/>
+      100% local Flask platform for sentiment (Macro F1 <code>0.7040</code>) &amp; emotion (Macro F1 <code>0.9278</code>) analysis across a 5-model benchmark (<code>Soft-Vote Ensemble</code>, <code>LinearSVC</code>, <code>LogReg</code>, <code>NB</code>, <code>BiLSTM</code>), live Arena, explainability, calibration audit, Dark Mode, bulk CSV &amp; 22 <code>pytest</code> tests.
+      <br/><br/>
+      <code>Flask</code> <code>scikit-learn</code> <code>Keras BiLSTM</code> <code>NLP</code> <code>Explainable AI</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pawcare-topaz.vercel.app/">
+        <img src="assets/pawcare/01_home.png" alt="PawCare Veterinary Clinic & Home Care" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://pawcare-topaz.vercel.app/">PawCare — Veterinary Clinic &amp; Home Care</a></strong> <em>(Private Repo)</em>
+      <br/>
+      Live bilingual (<code>EN</code> / <code>اردو RTL</code>) veterinary care platform deployed on Vercel (<a href="https://pawcare-topaz.vercel.app/">Live Demo</a>). Features an interactive pet-care triage guide, doctor profiles, emergency contact line, service listings &amp; pre-filled WhatsApp appointment booking.
+      <br/><br/>
+      <code>Vercel</code> <code>Bilingual RTL</code> <code>WhatsApp Booking</code> <code>Private Source</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/WardaAhad/pulmoscan-ai">
@@ -142,6 +166,29 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><strong>Preview PawCare Screenshots (Triage Guide, Services &amp; Urdu RTL Mode)</strong> — <em>source code kept private</em></summary>
+  <br/>
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="assets/pawcare/02_triage.png" alt="PawCare Interactive Pet Care Guidance" />
+        <br/><sub>Interactive Pet Care Triage Guide</sub>
+      </td>
+      <td width="50%" align="center">
+        <img src="assets/pawcare/03_services.png" alt="PawCare Veterinary Services" />
+        <br/><sub>Home Visits, Online Consultations &amp; Vaccinations</sub>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="assets/pawcare/04_urdu_mode.png" alt="PawCare Full Urdu RTL Mode" width="80%" />
+        <br/><sub>Full Bilingual Urdu (RTL) Interface</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
