@@ -110,6 +110,10 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
         <img src="assets/pawcare/01_home.png" alt="PawCare Veterinary Clinic & Home Care" />
       </a>
       <br/><br/>
+      <a href="https://pawcare-topaz.vercel.app/">
+        <img src="assets/pawcare/02_triage.png" alt="PawCare Interactive Pet Care Guidance" />
+      </a>
+      <br/><br/>
       <strong><a href="https://pawcare-topaz.vercel.app/">PawCare — Veterinary Clinic &amp; Home Care</a></strong> <em>(Private Repo)</em>
       <br/>
       Live bilingual (<code>EN</code> / <code>اردو RTL</code>) veterinary care platform deployed on Vercel (<a href="https://pawcare-topaz.vercel.app/">Live Demo</a>). Features an interactive pet-care triage guide, doctor profiles, emergency contact line, service listings &amp; pre-filled WhatsApp appointment booking.
@@ -168,22 +172,16 @@ I am an **AI & Machine Learning Engineer** focused on building practical AI and 
 </table>
 
 <details>
-  <summary><strong>Preview PawCare Screenshots (Triage Guide, Services &amp; Urdu RTL Mode)</strong> — <em>source code kept private</em></summary>
+  <summary><strong>More PawCare Screenshots (Services &amp; Urdu RTL Mode)</strong> — <em>source code kept private</em></summary>
   <br/>
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="assets/pawcare/02_triage.png" alt="PawCare Interactive Pet Care Guidance" />
-        <br/><sub>Interactive Pet Care Triage Guide</sub>
-      </td>
-      <td width="50%" align="center">
         <img src="assets/pawcare/03_services.png" alt="PawCare Veterinary Services" />
         <br/><sub>Home Visits, Online Consultations &amp; Vaccinations</sub>
       </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="assets/pawcare/04_urdu_mode.png" alt="PawCare Full Urdu RTL Mode" width="80%" />
+      <td width="50%" align="center">
+        <img src="assets/pawcare/04_urdu_mode.png" alt="PawCare Full Urdu RTL Mode" />
         <br/><sub>Full Bilingual Urdu (RTL) Interface</sub>
       </td>
     </tr>
